@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Celrenus D. Moore 10797 — Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="mycss.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="home.html">
+        <span class="brand-main">Celrenus</span><span class="brand-sub">Portfolio</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="home.html" class="nav-link active">Home</a>
+        <a href="about me.html" class="nav-link">About Me</a>
+        <a href="contact me.html" class="nav-link">Contact</a>
+      </nav>
+
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <i class="fa fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container grid-2">
+      <div class="hero-left">
+        <h1 class="hero-title">Designing meaningful visuals & interactive experiences, a born football lover and a movie and music lover</h1>
+        <p class="hero-sub">Hi, I'm <strong>Celrenus D.Moore-10797</Moore-10797></strong> — a multimedia artist & web dev. I combine art with responsive code to build projects that tell stories.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="about me.html">Learn More</a>
+          <a class="btn ghost" href="#projects">View Projects</a>
+        </div>
+
+        <ul class="skills-inline">
+          <li><i class="fa-brands fa-html5"></i> HTML</li>
+          <li><i class="fa-brands fa-css3-alt"></i> CSS</li>
+        </ul>
+      </div>
+
+      <div class="hero-right">
+        <!-- profile clickable image opens modal -->
+        <div class="profile-card" tabindex="0">
+          <img id="profilePhoto" src="493936847_1261654612236237_7182295364520196842_n.jpg" alt="Celrenus D. Moore portrait" class="profile-img">
+          <div class="profile-overlay">
+            <button class="btn small" id="openProfile">About me</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container projects-section">
+      <h2 class="section-title">Featured Projects</h2>
+
+      <div class="projects-grid">
+        <!-- Project card 1 -->
+        <article class="card project-card">
+          <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1526318472351-c75fcf0700a9?w=800&q=60&auto=format&fit=crop');"></div>
+          <div class="card-body">
+            <h3>Interactive Gallery</h3>
+            <p>Responsive image gallery with CSS grid, lazy-loading and micro-interactions.</p>
+            <div class="card-tags">
+              <span>HTML</span><span>CSS Grid</span><span>JS</span>
+            </div>
+            <a class="btn small" href="#">View Project</a>
+          </div>
+        </article>
+
+        <!-- Project card 2 -->
+        <article class="card project-card">
+          <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1519337265831-281ec6cc8514?w=800&q=60&auto=format&fit=crop');"></div>
+          <div class="card-body">
+            <h3>Packaging Design</h3>
+            <p>Sourdough packaging concept: hand-drawn wheat motifs and elegant typography.</p>
+            <div class="card-tags">
+              <span>Illustrator</span><span>Photoshop</span>
+            </div>
+            <a class="btn small" href="#">View Project</a>
+          </div>
+        </article>
+
+        <!-- Project card 3 -->
+        <article class="card project-card">
+          <div class="card-media" style="background-image:url('https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=800&q=60&auto=format&fit=crop');"></div>
+          <div class="card-body">
+            <h3>Motion Poster</h3>
+            <p>Animated poster using keyframes and SVG morphing for a student film promo.</p>
+            <div class="card-tags">
+              <span>Animation</span><span>SVG</span>
+            </div>
+            <a class="btn small" href="#">View Project</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills grid -->
+    <section class="container skills-section">
+      <h2 class="section-title">Skills & Tools</h2>
+
+      <div class="skills-grid">
+        <div class="skill">
+          <h4>HTML / Semantics</h4>
+          <div class="skill-bar"><div style="width:92%"></div></div>
+        </div>
+        <div class="skill">
+          <h4>CSS / Layout</h4>
+          <div class="skill-bar"><div style="width:88%"></div></div>
+        </div>
+        <div class="skill">
+          <h4>Javascript</h4>
+          <div class="skill-bar"><div style="width:72%"></div></div>
+        </div>
+        <div class="skill">
+          <h4>Adobe Suite</h4>
+          <div class="skill-bar"><div style="width:85%"></div></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p>&copy; <span id="year"></span> Celrenus D. Moore — All rights reserved.</p>
+      </div>
+
+      <div class="footer-right">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="contact me.html" class="contact-link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Profile modal -->
+  <div class="modal" id="profileModal" role="dialog" aria-hidden="true" aria-labelledby="profileTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Close profile">&times;</button>
+      <div class="modal-content">
+        <h2 id="profileTitle">About Celrenus D. Moore</h2>
+        <p><strong>Section:</strong> ART 277 — Section 2</p>
+        <p>I am trying to create multimedia projects that combine graphic design, illustration and interactive web components. I’m currently studying at Starz University and working on Javascript, CSS and web experiences.</p>
+        <p><strong>Interests:</strong> Typography, interactive storytelling, sourdough packaging, eFootball design.</p>
+        <a class="btn" href="about me.html">See full bio</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="myaction.js"></script>
+</body>
+</html>

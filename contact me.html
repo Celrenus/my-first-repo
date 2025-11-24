@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Celrenus D. Moore</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <a href="https://www.facebook.com/profile.php?id=100089854598634&sk=photos" target="_blank">💬 this is our facebook link</a>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&fa  <link rel="stylesheet" href="mycss.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="home.html"><span class="brand-main">Celrenus</span><span class="brand-sub">Portfolio</span></a>
+      <nav class="main-nav">
+        <a href="home.html" class="nav-link">Home</a>
+        <a href="about me.html" class="nav-link">About Me</a>
+        <a href="contact me.html" class="nav-link active">Contact</a>
+      </nav>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false"><i class="fa fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main class="container contact-main">
+    <section class="contact-grid">
+      <div>
+        <h1>Contact Me</h1>
+        <p>If you'd like to collaborate or ask questions, drop a message below.</p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <label>
+            Name
+            <input name="name" required placeholder="Your name">
+          </label>
+
+          <label>
+            Email
+            <input name="email" type="email" required placeholder="you@example.com">
+          </label>
+
+          <label>
+            Message
+            <textarea name="message" rows="6" required placeholder="Tell me about your project..."></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Send Message</button>
+            <button type="reset" class="btn ghost">Reset</button>
+          </div>
+        </form>
+      </div>
+
+      <aside class="contact-info">
+        <div class="card soft">
+          <h4>Contact Info</h4>
+          <p><i class="fa-regular fa-envelope"></i> celrenusmoore2005@gmail.com</p>
+          <p><i class="fa-brands fa-whatsapp"></i> +231 772837442</p>
+          <p><strong>Note:</strong> You must confirm the submission in the pop-up modal.</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Confirm modal -->
+  <div class="modal" id="confirmModal" role="dialog" aria-hidden="true" aria-labelledby="confirmTitle">
+    <div class="modal-dialog small">
+      <div class="modal-content">
+        <h3 id="confirmTitle">Are you sure you want to submit this form?</h3>
+        <p>Please confirm you want to send this message.</p>
+        <div class="modal-actions">
+          <button class="btn primary" id="confirmYes">Yes, submit</button>
+          <button class="btn ghost" id="confirmNo">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Success toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="myaction.js"></script>
+</body>
+</html>
